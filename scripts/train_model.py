@@ -37,9 +37,9 @@ from sklearn.metrics import (
     classification_report
 )
 
-# ---------------------------------------------------------------------------
+# --------------------------------------------------------------------------
 # Robust path resolution — works from any working directory
-# ---------------------------------------------------------------------------
+# --------------------------------------------------------------------------
 SCRIPT_DIR  = Path(__file__).resolve().parent
 PROJECT_DIR = SCRIPT_DIR.parent          # CN_FINAL/
 DATA_PATH   = PROJECT_DIR / "data" / "processed_data.joblib"
