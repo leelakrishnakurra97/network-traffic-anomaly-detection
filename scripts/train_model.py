@@ -147,9 +147,9 @@ def train_and_evaluate():
     rf_train_time = time.time() - rf_start
     print(f"  Completed in {rf_train_time:.2f}s")
 
-    # ------------------------------------------------------------------
+    # -----------------------------------------------------------------
     # 3. Train Isolation Forest (Benign baseline ONLY)
-    # ------------------------------------------------------------------
+    # -----------------------------------------------------------------
     print("\n[2/3] Training IsolationForest on Benign training samples only...")
     X_train_benign = X_train[y_train == 0]
     if len(X_train_benign) == 0:
