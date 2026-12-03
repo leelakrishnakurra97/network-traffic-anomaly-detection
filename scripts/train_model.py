@@ -59,9 +59,9 @@ def train_and_evaluate():
     print("NETSENTINEL — Machine Learning Training Pipeline (Version: v1)")
     print("=" * 65)
 
-    # ------------------------------------------------------------------
+    # -----------------------------------------------------------------
     # 1. Load and validate processed dataset
-    # ------------------------------------------------------------------
+    # -----------------------------------------------------------------
     if not DATA_PATH.exists():
         print(f"Error: '{DATA_PATH}' not found. Run scripts/prepare_dataset.py first.")
         sys.exit(1)
