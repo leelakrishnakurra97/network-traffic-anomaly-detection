@@ -21,7 +21,7 @@ No model artifact is written until all training and evaluation succeeds.
 import os
 import sys
 import time
-import json
+import jso
 import datetime
 import numpy as np
 from pathlib import Path
