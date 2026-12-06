@@ -2,8 +2,7 @@
 
 ## 1\. Project Overview
 
-NETSENTINEL is a network security platform that uses machine learning and DNS traffic analysis to detect suspicious activities such as DNS tunneling, data exfiltration, and algorithmically generated domains. It analyzes PCAP and PCAPNG files and displays threat analysis results through a web-based dashboard.
-
+NETSENTINEL is a network security platform that uses machine learning and DNS traffic analysis to detect suspicious activities such as DNS tunneling, data exfiltration, and algorithmically generated domains. 
 ## 2\. Problem Statement
 
 DNS traffic can be exploited by attackers to transfer sensitive information, communicate with malicious servers, and bypass traditional security controls. Manual traffic analysis is time-consuming and may fail to identify hidden threats.
