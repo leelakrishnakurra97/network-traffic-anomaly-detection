@@ -17,7 +17,7 @@
 /* Custom scrollbars */
 ::-webkit-scrollbar {
   width: 7px;
-  height: 8px;
+  height: 9px;
 }
 
 ::-webkit-scrollbar-track {
