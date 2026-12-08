@@ -17,7 +17,7 @@ import AdminDashboardPage from './pages/AdminDashboardPage';
 import AdminModelsPage from './pages/AdminModelsPage';
 import AdminTrainingPage from './pages/AdminTrainingPage';
 
-export default function pp() {
+export default function App() {
   return (
     <AuthProvider>
       <Router>
